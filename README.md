@@ -47,6 +47,4 @@ Kp = 33.9; Ki = 3.38; Kd = 0.8; balance_offset = 1.4; maxChange = 25; deadband =
 
 Code được giữ nguyên từ file cung cấp. Bản đóng gói này chưa được biên dịch hoặc thử trên phần cứng; chưa xác định phiên bản ESP32 Arduino core đã dùng. Các ngưỡng điều khiển trong code không thay thế việc kiểm tra thực tế.
 
-- Thời gian thực hiện: [Điền]
-- Hình thức cá nhân / nhóm và đóng góp: [Điền]
-- Kết quả đo, video demo và ảnh lắp ráp: [Bổ sung]
+
